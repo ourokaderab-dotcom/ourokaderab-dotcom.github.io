@@ -14,12 +14,12 @@
 window.GALLERIES = {
   kuka: [
     { type: 'video', src: 'assets/media/kuka/kuka-dynamique.mp4', thumb: 'assets/media/kuka/poster-dynamique-thumb.jpg', poster: 'assets/media/kuka/poster-dynamique.jpg',
-      fr: 'Prise dynamique : le robot suit le colis et le saisit sur le convoyeur en mouvement.',
-      en: 'Dynamic pick: the robot tracks the parcel and grabs it on the moving conveyor.' },
+      fr: 'Prise dynamique : le robot suit le produit et le saisit sur le convoyeur en mouvement.',
+      en: 'Dynamic pick: the robot tracks the product and grabs it on the moving conveyor.' },
     { type: 'video', src: 'assets/media/kuka/kuka-explique-fr.mp4', thumb: 'assets/media/kuka/kuka-explique-fr-thumb.jpg', poster: 'assets/media/kuka/kuka-explique-fr.jpg',
       srcEn: 'assets/media/kuka/kuka-explique-en.mp4', posterEn: 'assets/media/kuka/kuka-explique-en.jpg',
-      fr: 'L\'interruption expliquée : le robot laisse le cube, traite le colis prioritaire, puis reprend son cycle.',
-      en: 'The interrupt explained: the robot leaves the cube, handles the priority parcel, then resumes its cycle.' },
+      fr: 'L\'interruption expliquée : le robot laisse le cube, traite le produit prioritaire, puis reprend son cycle.',
+      en: 'The interrupt explained: the robot leaves the cube, handles the priority product, then resumes its cycle.' },
     { type: 'video', src: 'assets/media/kuka/kuka-gros-plan.mp4', thumb: 'assets/media/kuka/poster-gros-plan-thumb.jpg', poster: 'assets/media/kuka/poster-gros-plan.jpg',
       fr: 'Gros plan sur la prise : approche, serrage, dégagement.',
       en: 'Close-up of the pick: approach, grip, lift.' },
