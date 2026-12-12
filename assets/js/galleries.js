@@ -96,6 +96,9 @@ window.GALLERIES = {
   ],
 
   bascule: [
+    { type: 'image', src: 'assets/media/bascule/decoupe-laser.jpg', thumb: 'assets/media/bascule/decoupe-laser-thumb.jpg',
+      fr: 'Découpe laser de la croix.',
+      en: 'Laser cutting of the cross.' },
     { type: 'image', src: 'assets/media/bascule/interface-pid.jpg', thumb: 'assets/media/bascule/interface-pid-thumb.jpg',
       fr: 'Interface Python de réglage : gains du PID, consigne, angle mesuré, erreur et commande moteur en temps réel.',
       en: 'Python tuning interface: PID gains, setpoint, measured angle, error and motor command in real time.' },
@@ -105,9 +108,6 @@ window.GALLERIES = {
     { type: 'image', src: 'assets/media/bascule/cao-piece-centrale.jpg', thumb: 'assets/media/bascule/cao-piece-centrale-thumb.jpg',
       fr: 'Pièce centrale conçue pour recevoir des bras coupés, car la découpeuse laser est trop petite pour la croix entière.',
       en: 'Central part designed to hold separate arms, because the laser cutter is too small for the whole cross.' },
-    { type: 'image', src: 'assets/media/bascule/decoupe-laser.jpg', thumb: 'assets/media/bascule/decoupe-laser-thumb.jpg',
-      fr: 'Découpe laser de la croix.',
-      en: 'Laser cutting of the cross.' },
     { type: 'video', src: 'assets/media/bascule/impression-3d.mp4', thumb: 'assets/media/bascule/impression-3d-thumb.jpg', poster: 'assets/media/bascule/impression-3d.jpg',
       fr: 'Impression 3D des pièces du montage.',
       en: '3D printing of the frame parts.' }
