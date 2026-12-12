@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="fr" data-lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdel-Kader Ouro-Yondou · Automatisme, robotique &amp; embarqué</title>
+  <meta name="description" content="Abdel-Kader Ouro-Yondou : automatisme, robotique industrielle, vision et systèmes embarqués. Cellule KUKA guidée par vision, station S7-1200 supervisée sous Node-RED, stations Profinet, firmware IoT.">
+  <meta name="author" content="Abdel-Kader Ouro-Yondou">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abdel-Kader Ouro-Yondou · Automatisme, robotique & embarqué">
+  <meta property="og:description" content="Robots KUKA, FANUC, ABB, Stäubli · Automates Siemens · Vision 3D Keyence · Supervision Node-RED · Firmware IoT.">
+  <!-- Adresse du site : à changer ici si le domaine change -->
+  <link rel="canonical" href="https://ourokaderab-dotcom.github.io/">
+  <meta property="og:url" content="https://ourokaderab-dotcom.github.io/">
+  <meta property="og:image" content="https://ourokaderab-dotcom.github.io/assets/img/partage.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0A0D12">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FF7A1A'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%230A0D12'%3EAK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    /* Langue choisie avant l'affichage (évite un flash de la mauvaise langue) */
+    (function () {
+      var l = null;
+      var m = location.search.match(/[?&]lang=(fr|en)\b/) || location.hash.match(/^#(fr|en)$/);
+      if (m) l = m[1];
+      if (!l) { try { l = localStorage.getItem('lang'); } catch (e) {} }
+      if (l !== 'fr' && l !== 'en') l = /^fr\b/i.test(navigator.language || 'fr') ? 'fr' : 'en';
+      document.documentElement.lang = l;
+      document.documentElement.setAttribute('data-lang', l);
+      document.documentElement.className += ' js';
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main"><span lang="fr">Aller au contenu</span><span lang="en">Skip to content</span></a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Haut de page">
+        <span class="brand-mark">AK</span>
+        <span class="brand-name">Ouro-Yondou</span>
+      </a>
+      <nav class="menu" aria-label="Sections">
+        <a href="#projets"><span lang="fr">Projets</span><span lang="en">Projects</span></a>
+        <a href="#competences"><span lang="fr">Compétences</span><span lang="en">Skills</span></a>
+        <a href="#parcours"><span lang="fr">Parcours</span><span lang="en">Background</span></a>
+        <a href="#distinctions"><span lang="fr">Distinctions</span><span lang="en">Awards</span></a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Langue / Language">
+          <button type="button" data-set-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-primary btn-sm" lang="fr" href="assets/cv/CV_OURO-YONDOU_Automatisme_Robotique_FR.pdf" download>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>CV
+        </a>
+        <a class="btn btn-primary btn-sm" lang="en" href="assets/cv/CV_OURO-YONDOU_Robotics_Automation_EN.pdf" download>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>CV
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <!-- STATUT (1/2) : à modifier ici quand ta situation change -->
+          <p class="kicker">
+            <span class="led" aria-hidden="true"></span>
+            <span lang="fr">Disponible · stage de fin d'études dès février 2027</span>
+            <span lang="en">Available · final-year internship from February 2027</span>
+          </p>
+          <h1>Abdel-Kader <span class="nowrap">Ouro-Yondou</span></h1>
+          <p class="role">
+            <span lang="fr">Automatisme · Robotique industrielle · Systèmes embarqués</span>
+            <span lang="en">Industrial automation · Robotics · Embedded systems</span>
+          </p>
+          <p class="headline" lang="fr">Je fais travailler ensemble <em>automates</em>, <em>robots</em> et <em>données</em>.</p>
+          <p class="headline" lang="en">I make <em>PLCs</em>, <em>robots</em> and <em>data</em> work together.</p>
+          <p class="lead" lang="fr">
+            Formé en automatique, robotique et systèmes embarqués (Master à l'Université Clermont Auvergne, cycle ingénieur à l'IGA).
+            J'ai intégré une cellule robotisée KUKA guidée par vision 3D, programmé des stations Siemens supervisées depuis le web,
+            et développé du firmware IoT en entreprise pendant 1 an et 8 mois.
+          </p>
+          <p class="lead" lang="en">
+            Trained in control, robotics and embedded systems (MSc at Université Clermont Auvergne, engineering degree at IGA).
+            I integrated a KUKA robotic cell guided by 3D vision, programmed Siemens stations supervised from the web,
+            and spent 20 months writing IoT firmware in industry.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#projets">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span lang="fr">Voir les projets</span><span lang="en">See the projects</span>
+            </a>
+            <a class="btn btn-ghost" lang="fr" href="assets/cv/CV_OURO-YONDOU_Automatisme_Robotique_FR.pdf" download>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>Télécharger le CV
+            </a>
+            <a class="btn btn-ghost" lang="en" href="assets/cv/CV_OURO-YONDOU_Robotics_Automation_EN.pdf" download>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>Download CV
+            </a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/abdel-kader-ouro-yondou-365103244/" target="_blank" rel="noopener">
+              <svg class="ico ico-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg>LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <aside class="hmi reveal" aria-label="Fiche profil">
+          <div class="hmi-head">
+            <span lang="fr">Fiche profil</span><span lang="en">Profile sheet</span>
+            <span class="andon" aria-hidden="true"><i class="g"></i><i class="a"></i><i class="r"></i></span>
+          </div>
+          <div class="hmi-body">
+            <img class="hmi-photo" src="assets/img/photo.png" width="156" height="247" alt="Portrait d'Abdel-Kader Ouro-Yondou">
+            <dl class="hmi-list">
+              <!-- STATUT (2/2) : à modifier ici aussi -->
+              <div>
+                <dt><span lang="fr">Statut</span><span lang="en">Status</span></dt>
+                <dd class="ok"><span class="led" aria-hidden="true"></span><span lang="fr">Stage PFE · fév. 2027</span><span lang="en">Internship · Feb. 2027</span></dd>
+              </div>
+              <div>
+                <dt><span lang="fr">Spécialités</span><span lang="en">Focus</span></dt>
+                <dd><span lang="fr">Automatisme · Robotique · Vision · Embarqué</span><span lang="en">Automation · Robotics · Vision · Embedded</span></dd>
+              </div>
+              <div>
+                <dt><span lang="fr">Mobilité</span><span lang="en">Mobility</span></dt>
+                <dd>France &amp; Europe</dd>
+              </div>
+              <div>
+                <dt><span lang="fr">Basé à</span><span lang="en">Based in</span></dt>
+                <dd>Clermont-Ferrand</dd>
+              </div>
+              <div>
+                <dt><span lang="fr">Langues</span><span lang="en">Languages</span></dt>
+                <dd><span lang="fr">Français · Anglais (B1)</span><span lang="en">French · English (B1)</span></dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+
+      <div class="container">
+        <ul class="stats reveal">
+          <li>
+            <strong>4</strong>
+            <span lang="fr">marques de robots industriels programmées</span>
+            <span lang="en">industrial robot brands programmed</span>
+          </li>
+          <li>
+            <strong lang="fr">1 an 8 mois</strong><strong lang="en">20 months</strong>
+            <span lang="fr">de firmware embarqué en entreprise</span>
+            <span lang="en">of embedded firmware work in industry</span>
+          </li>
+          <li>
+            <strong>Bac+5</strong>
+            <span lang="fr">double cursus France · Maroc</span>
+            <span lang="en">dual degree, France · Morocco</span>
+          </li>
+          <li>
+            <strong lang="fr">3 podiums</strong><strong lang="en">3 podiums</strong>
+            <span lang="fr">en compétitions d'ingénierie</span>
+            <span lang="en">in engineering competitions</span>
+          </li>
+        </ul>
+
+        <div class="brands reveal">
+          <p class="brands-label"><span lang="fr">Matériel programmé</span><span lang="en">Hardware I've programmed</span></p>
+          <ul>
+            <li>KUKA</li><li>FANUC</li><li>ABB</li><li>Stäubli</li><li>Siemens S7-1500 / 1200</li><li>Schneider</li><li>Keyence 3D</li><li>STM32</li><li>ESP32</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJET 01 : CELLULE KUKA ============ -->
+    <section class="section" id="projets">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">01 <span lang="fr">Projet phare</span><span lang="en">Featured project</span></p>
+          <h2 lang="fr">Un robot KUKA qui attrape des colis en mouvement, guidé par la vision</h2>
+          <h2 lang="en">A KUKA robot that picks moving parcels, guided by vision</h2>
+        </header>
+
+        <article class="case reveal">
+          <div class="case-media">
+            <button class="video-frame" type="button" data-open="kuka" data-index="0" aria-label="Agrandir la vidéo de prise dynamique">
+              <video class="autoplay" muted loop playsinline preload="none" poster="assets/media/kuka/poster-dynamique.jpg">
+                <source src="assets/media/kuka/kuka-dynamique.mp4" type="video/mp4">
+              </video>
+              <span class="badge-live"><span class="led" aria-hidden="true"></span><span lang="fr">Prise dynamique · vidéo réelle</span><span lang="en">Dynamic pick · real footage</span></span>
+              <span class="expand" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></span>
+            </button>
+            <div class="thumbs" data-thumbs="kuka" data-skip="1" aria-label="Galerie du projet"></div>
+          </div>
+
+          <div class="case-body">
+            <p class="case-meta">Institut Pascal · Université Clermont Auvergne · 2026</p>
+
+            <h3><span lang="fr">L'objectif</span><span lang="en">The goal</span></h3>
+            <p lang="fr">Saisir avec un robot <strong>KUKA Agilus KR 6</strong> des colis arrêtés ou <strong>en mouvement sur un convoyeur</strong>, à partir de leur position mesurée par une caméra <strong>Keyence</strong>, et suivre chaque prise à distance.</p>
+            <p lang="en">Use a <strong>KUKA Agilus KR 6</strong> robot to pick parcels, stopped or <strong>moving on a conveyor</strong>, from their position measured by a <strong>Keyence</strong> camera, and track every pick remotely.</p>
+
+            <h3><span lang="fr">Ce que j'ai fait</span><span lang="en">What I did</span></h3>
+            <ul class="ticks" lang="fr">
+              <li>Intégration de la cellule : robot 6 axes, caméra 3D, automates <strong>Siemens</strong> et <strong>Schneider</strong>, convoyeur synchronisé.</li>
+              <li>Deux modes de prise, <strong>statique</strong> et <strong>dynamique</strong>, avec gestion de l'interruption de cycle.</li>
+              <li>Un pont logiciel en <strong>Python</strong> qui relie le robot, la caméra et une base Firebase.</li>
+              <li>Une <strong>supervision web</strong> : position du robot en direct, commandes, historique OK / NG avec photo, statistiques, vue 3D et alerte e-mail sur pièce NG.</li>
+            </ul>
+            <ul class="ticks" lang="en">
+              <li>Integrated the cell: 6-axis robot, 3D camera, <strong>Siemens</strong> and <strong>Schneider</strong> PLCs, synchronised conveyor.</li>
+              <li>Two pick modes, <strong>static</strong> and <strong>dynamic</strong>, including cycle-interruption handling.</li>
+              <li>A <strong>Python</strong> software bridge linking the robot, the camera and a Firebase database.</li>
+              <li>A <strong>web supervision</strong>: live robot position, controls, OK / NG history with photos, statistics, 3D view and e-mail alert on NG parts.</li>
+            </ul>
+
+            <div class="result">
+              <span class="result-label"><span lang="fr">Résultat</span><span lang="en">Outcome</span></span>
+              <p lang="fr">Cellule fonctionnelle : le robot localise et saisit les colis <strong>en mouvement</strong>, et chaque prise est tracée dans la supervision.</p>
+              <p lang="en">Working cell: the robot locates and picks parcels <strong>on the move</strong>, and every pick is logged in the supervision.</p>
+            </div>
+
+            <ul class="tags" aria-label="Technologies">
+              <li>KUKA KR 6</li><li>Keyence</li><li>Siemens</li><li>Schneider</li><li>Python</li><li>Firebase</li>
+              <li lang="fr">Supervision web</li><li lang="en">Web supervision</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROJET 02 : STATION S7-1200 + NODE-RED ============ -->
+    <section class="section section-tight">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">02 <span lang="fr">Rétrofit</span><span lang="en">Retrofit</span></p>
+          <h2 lang="fr">Remettre en service une station pick &amp; place S7-1200, sans aucune documentation</h2>
+          <h2 lang="en">Bringing an S7-1200 pick &amp; place station back to life, with no documentation</h2>
+        </header>
+
+        <article class="case case-reverse reveal">
+          <div class="case-media">
+            <button class="shot-frame" type="button" data-open="supervision" data-index="0" aria-label="Agrandir la photo de la station">
+              <img src="assets/media/supervision/station-reelle.jpg" width="1280" height="960" loading="lazy" alt="Station pick and place réelle à 3 axes et ventouse, reliée à l'automate" style="object-position: center 45%">
+              <span class="expand" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></span>
+            </button>
+            <div class="thumbs" data-thumbs="supervision" data-skip="1" aria-label="Galerie du projet"></div>
+          </div>
+
+          <div class="case-body">
+            <p class="case-meta"><span lang="fr">Master 2 · Université Clermont Auvergne · en binôme · oct. – déc. 2026</span><span lang="en">MSc · Université Clermont Auvergne · team of two · Oct – Dec 2026</span></p>
+
+            <h3><span lang="fr">Le contexte</span><span lang="en">The context</span></h3>
+            <p lang="fr">Un « client » veut faire repartir un robot pick &amp; place (<strong>3 axes, pince aspirante à vide</strong>) dont toute la documentation a disparu après une inondation. Il faut tout retrouver sur la machine, puis la livrer exploitable et documentée.</p>
+            <p lang="en">A “client” wants to restart a pick &amp; place robot (<strong>3 axes, vacuum suction gripper</strong>) whose documentation was lost in a flood. Everything has to be recovered from the machine itself, then handed over working and documented.</p>
+
+            <h3><span lang="fr">Ce que j'ai fait</span><span lang="en">What I did</span></h3>
+            <ul class="ticks" lang="fr">
+              <li>Avec mon binôme : relevé des entrées/sorties, table des variables, prise de référence des axes, mode manuel et <strong>cycle automatique en 11 étapes</strong> sur <strong>S7-1200</strong> (TIA Portal V16).</li>
+              <li>Seul : les modes de marche et d'arrêt selon le <strong>GEMMA</strong>, et le pupitre opérateur <strong>KTP700</strong>.</li>
+              <li>Seul : la <strong>supervision web Node-RED</strong> protégée par connexion (administrateur, opérateur), avec indicateurs de production, journal et rapports, ainsi que la <strong>simulation 3D</strong> du robot.</li>
+              <li>Seul : un <strong>assistant de panne</strong> qui fonctionne hors ligne. Des règles de diagnostic trouvent la cause, et une IA locale (Ollama) l'explique à l'opérateur, en lecture seule, sans jamais commander la machine.</li>
+            </ul>
+            <ul class="ticks" lang="en">
+              <li>With my teammate: I/O survey, variable table, axis homing, manual mode and an <strong>11-step automatic cycle</strong> on an <strong>S7-1200</strong> (TIA Portal V16).</li>
+              <li>On my own: run and stop modes following <strong>GEMMA</strong>, and the <strong>KTP700</strong> operator panel.</li>
+              <li>On my own: the login-protected <strong>Node-RED web supervision</strong> (admin, operator), with production KPIs, event log and reports, plus the robot's <strong>3D simulation</strong>.</li>
+              <li>On my own: an offline <strong>troubleshooting assistant</strong>. Diagnostic rules find the cause, and a local AI (Ollama) explains it to the operator, read-only, never controlling the machine.</li>
+            </ul>
+
+            <div class="result">
+              <span class="result-label"><span lang="fr">Résultat</span><span lang="en">Outcome</span></span>
+              <p lang="fr">Machine remise en service : <strong>cycle régulier d'environ 15,5 s</strong> (15,2 s au meilleur). La supervision a même repéré un bug d'adressage dans l'automate, qui a été corrigé.</p>
+              <p lang="en">Machine back in service: <strong>steady cycle of about 15.5 s</strong> (15.2 s best). The supervision even caught an addressing bug in the PLC program, which was fixed.</p>
+            </div>
+
+            <ul class="tags" aria-label="Technologies">
+              <li>S7-1200</li><li>TIA Portal V16</li><li>GEMMA</li><li>KTP700</li><li>Node-RED</li><li>Ollama</li>
+              <li lang="fr">Rétrofit</li><li lang="en">Retrofit</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ AUTRES PROJETS ============ -->
+    <section class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">03 <span lang="fr">Autres projets</span><span lang="en">More projects</span></p>
+          <h2 lang="fr">Des lignes automatisées aux objets connectés</h2>
+          <h2 lang="en">From automated lines to connected devices</h2>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <button class="card-cover" type="button" data-open="moteur" data-index="0" aria-label="Voir les captures de la supervision du moteur">
+              <img src="assets/media/moteur/v3-vue-ensemble-thumb.jpg" width="560" height="387" loading="lazy" alt="Page web de supervision d'un moteur de traction">
+              <span class="cover-badge"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 15-5-5-8 9"/></svg>9 captures</span>
+            </button>
+            <div class="card-top">
+              <span class="card-ctx"><span lang="fr">Master 2 · UCA · projet de groupe</span><span lang="en">MSc · UCA · team project</span></span>
+            </div>
+            <h3><span lang="fr">Supervision IoT d'un moteur de traction</span><span lang="en">IoT supervision of a traction motor</span></h3>
+            <p lang="fr">Un ESP32 mesure température, vibration et courant toutes les 2 s, décide seul de l'état (normal, alerte, défaut) et coupe le moteur en cas de défaut, même sans réseau. Les données passent par MQTT vers Node-RED : page web avec connexion, START / STOP, courbes, journal, export CSV et vue 3D.</p>
+            <p lang="en">An ESP32 reads temperature, vibration and current every 2 s, decides the state on its own (normal, alert, fault) and stops the motor on a fault, even without network. Data flows over MQTT to Node-RED: a web page with login, START / STOP, trends, event log, CSV export and a 3D view.</p>
+            <ul class="tags"><li>ESP32</li><li>FreeRTOS</li><li>MQTT</li><li>Node-RED</li><li>WebGL</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <button class="card-cover" type="button" data-open="bascule" data-index="0" aria-label="Voir les photos et la vidéo du bras à hélice">
+              <img src="assets/media/bascule/interface-pid-thumb.jpg" width="560" height="294" loading="lazy" alt="Interface de réglage du PID avec les courbes d'angle et de commande">
+              <span class="cover-badge"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 15-5-5-8 9"/></svg><span lang="fr">4 photos + vidéo</span><span lang="en">4 photos + video</span></span>
+            </button>
+            <div class="card-top">
+              <span class="card-ctx"><span lang="fr">Master 2 · UCA · en cours</span><span lang="en">MSc · UCA · ongoing</span></span>
+            </div>
+            <h3><span lang="fr">Bras à hélice asservi en PID</span><span lang="en">PID-controlled propeller arm</span></h3>
+            <p lang="fr">Un bras qui bascule autour d'un axe, soulevé par un moteur à hélice. Un Arduino lit l'angle avec une centrale MPU-6050 et ajuste la poussée par un PID à 50 Hz. Une interface Python règle les gains et enregistre les essais, et le système est modélisé sous MATLAB. Phase 2 : deux axes (roulis, tangage), avec des pièces conçues en CAO, découpées au laser et imprimées en 3D. Prochaine étape : un drone 4 moteurs sur ESP32, piloté par ROS 2.</p>
+            <p lang="en">An arm tilting around an axis, lifted by a propeller motor. An Arduino reads the angle from an MPU-6050 IMU and adjusts the thrust with a 50 Hz PID. A Python interface tunes the gains and logs the tests, and the system is modelled in MATLAB. Phase 2: two axes (roll, pitch), with parts designed in CAD, laser-cut and 3D-printed. Next step: a 4-motor drone on an ESP32, driven by ROS 2.</p>
+            <ul class="tags"><li>Arduino</li><li>MPU-6050</li><li>PID</li><li>Python</li><li>MATLAB</li><li lang="fr">CAO</li><li lang="en">CAD</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <button class="card-cover" type="button" data-open="staubli" data-index="0" aria-label="Voir les photos du projet Stäubli">
+              <img src="assets/media/staubli/programmation-thumb.jpg" width="560" height="747" loading="lazy" alt="Abdel-Kader Ouro-Yondou programme un robot Stäubli au pupitre" style="object-position: center 42%">
+              <span class="cover-badge"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 15-5-5-8 9"/></svg>3 photos</span>
+            </button>
+            <div class="card-top">
+              <span class="card-ctx"><span lang="fr">Master 2 · en trinôme · en cours</span><span lang="en">MSc · team of three · ongoing</span></span>
+            </div>
+            <h3><span lang="fr">Pick &amp; place avec un robot Stäubli</span><span lang="en">Pick &amp; place with a Stäubli robot</span></h3>
+            <p lang="fr">Programmation d'un robot Stäubli 6 axes : définition du repère de base et de l'outil, puis prise de pièces sur une table inclinée et dépose sur une table horizontale.</p>
+            <p lang="en">Programming a Stäubli 6-axis robot: defining the base frame and the tool, then picking parts from an inclined table and placing them on a horizontal one.</p>
+            <ul class="tags"><li>Stäubli</li><li lang="fr">Repère base</li><li lang="en">Base frame</li><li lang="fr">Repère outil</li><li lang="en">Tool frame</li><li>Pick &amp; place</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <button class="card-cover" type="button" data-open="pneumatique" data-index="0" aria-label="Voir la photo du banc pneumatique">
+              <img src="assets/media/pneumatique/banc-pneumatique-thumb.jpg" width="560" height="420" loading="lazy" alt="Banc pneumatique câblé avec deux vérins double effet">
+              <span class="cover-badge"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 15-5-5-8 9"/></svg>1 photo</span>
+            </button>
+            <div class="card-top">
+              <span class="card-ctx"><span lang="fr">Travaux pratiques · pneumatique</span><span lang="en">Lab work · pneumatics</span></span>
+            </div>
+            <h3><span lang="fr">Commande de deux vérins double effet</span><span lang="en">Controlling two double-acting cylinders</span></h3>
+            <p lang="fr">Choix des composants, puis câblage complet du circuit pneumatique, de l'arrivée d'air jusqu'aux actionneurs : deux vérins double effet pilotés par boutons poussoirs.</p>
+            <p lang="en">Selecting the components, then wiring the whole pneumatic circuit from the air supply to the actuators: two double-acting cylinders driven by push buttons.</p>
+            <ul class="tags"><li lang="fr">Pneumatique</li><li lang="en">Pneumatics</li><li lang="fr">Vérins double effet</li><li lang="en">Double-acting cylinders</li><li lang="fr">Distributeurs</li><li lang="en">Valves</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <button class="card-cover" type="button" data-open="stations" data-index="0" aria-label="Voir la vidéo et les photos des stations">
+              <img src="assets/media/stations/station-thumb.jpg" width="560" height="315" loading="lazy" alt="Station d'assemblage automatisée avec palette">
+              <span class="cover-badge"><svg class="ico ico-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span lang="fr">Vidéo + 3 photos</span><span lang="en">Video + 3 photos</span></span>
+            </button>
+            <div class="card-top">
+              <span class="card-ctx">IGA · Casablanca · 2024</span>
+            </div>
+            <h3><span lang="fr">Trois stations d'assemblage en réseau Profinet</span><span lang="en">Three assembly stations on Profinet</span></h3>
+            <p lang="fr">Programmation et mise en réseau de trois stations, chacune pilotée par un automate S7-1200 avec sa propre adresse IP. Les palettes passent d'une station à l'autre par des zones de transfert. Sécurité intégrée : arrêt d'urgence, capteurs autour des transferts, vitesse du chariot régulée.</p>
+            <p lang="en">Programmed and networked three stations, each driven by its own S7-1200 PLC with a unique IP address. Pallets move between stations through transfer zones. Built-in safety: emergency stops, sensors around transfers, regulated carriage speed.</p>
+            <ul class="tags"><li>S7-1200</li><li>Profinet</li><li>TIA Portal</li><li>Ladder</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <button class="card-cover" type="button" data-open="smartgate" data-index="0" aria-label="Voir les photos de SmartGate">
+              <img src="assets/media/competitions/smartgate-prototype-thumb.jpg" width="560" height="420" loading="lazy" alt="Prototype de serrure intelligente SmartGate">
+              <span class="cover-badge"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 15-5-5-8 9"/></svg>1 photo</span>
+            </button>
+            <div class="card-top">
+              <span class="card-ctx">IGA · Casablanca · 2024</span>
+            </div>
+            <h3><span lang="fr">SmartGate, serrure intelligente</span><span lang="en">SmartGate, a smart lock</span></h3>
+            <p lang="fr">Gestion de porte par badge RFID, empreinte digitale ou code. Module GSM pour les notifications et le déverrouillage à distance, détecteur de mouvement pour l'alarme, écran TFT et caméra de surveillance.</p>
+            <p lang="en">Door access by RFID badge, fingerprint or code. GSM module for notifications and remote unlocking, motion sensor for the alarm, TFT screen and surveillance camera.</p>
+            <ul class="tags"><li>RFID</li><li>GSM</li><li lang="fr">Biométrie</li><li lang="en">Biometrics</li><li>C++</li></ul>
+            <a class="card-award" href="#distinctions"><span lang="fr">Récompensé · voir Distinctions</span><span lang="en">Award-winning · see Awards</span></a>
+          </article>
+
+          <article class="card reveal">
+            <button class="card-cover" type="button" data-open="smarthome" data-index="0" aria-label="Voir la photo du prototype Smart Home">
+              <img src="assets/media/competitions/is4bi-prototype-thumb.jpg" width="560" height="1211" loading="lazy" alt="L'équipe présente le prototype Smart Home" style="object-position: center 34%">
+              <span class="cover-badge"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 15-5-5-8 9"/></svg>1 photo</span>
+            </button>
+            <div class="card-top">
+              <span class="card-ctx"><span lang="fr">IGA · Casablanca · 2024 · équipe de 4</span><span lang="en">IGA · Casablanca · 2024 · team of 4</span></span>
+            </div>
+            <h3><span lang="fr">Smart Home, maison connectée</span><span lang="en">Smart Home, a connected house</span></h3>
+            <p lang="fr">Un système pour gérer la maison à distance : éclairage, suivi de la consommation d'énergie, de la température et de la pression, alerte incendie par SMS et sur un site web. Les portes s'ouvrent par SMS ou depuis un chatbot.</p>
+            <p lang="en">A system to run the house remotely: lighting, energy use, temperature and pressure monitoring, fire alerts by SMS and on a website. Doors open by SMS or from a chatbot.</p>
+            <ul class="tags"><li>IoT</li><li>SMS</li><li lang="fr">Site web</li><li lang="en">Website</li><li>Chatbot</li></ul>
+            <a class="card-award" href="#distinctions"><span lang="fr">Récompensé · voir Distinctions</span><span lang="en">Award-winning · see Awards</span></a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top">
+              <svg class="card-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c4 5 7 9 7 13a7 7 0 0 1-14 0c0-4 3-8 7-13z"/><path d="M13 18a3 3 0 0 0 3 3"/><path d="M4 28h24"/></svg>
+              <span class="card-ctx"><span lang="fr">IGA · 2023 · projet IoT</span><span lang="en">IGA · 2023 · IoT project</span></span>
+            </div>
+            <h3><span lang="fr">Arrosage automatique connecté</span><span lang="en">Connected automatic watering</span></h3>
+            <p lang="fr">Un système qui maintient l'humidité des plantes : pompe pilotée automatiquement et suivi en temps réel sur smartphone.</p>
+            <p lang="en">A system that keeps plants at the right moisture level: automatically driven pump and real-time monitoring on a smartphone.</p>
+            <ul class="tags"><li>IoT</li><li>C++</li><li lang="fr">Capteurs</li><li lang="en">Sensors</li></ul>
+            <a class="card-award" href="#distinctions"><span lang="fr">Récompensé · voir Distinctions</span><span lang="en">Award-winning · see Awards</span></a>
+          </article>
+
+          <article class="card reveal">
+            <button class="card-cover" type="button" data-open="limo" data-index="0" aria-label="Voir les photos du robot Limo">
+              <img src="assets/media/limo/limo-reel-thumb.jpg" width="560" height="420" loading="lazy" alt="Robot mobile AgileX Limo au laboratoire">
+              <span class="cover-badge"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 15-5-5-8 9"/></svg>3 photos</span>
+            </button>
+            <div class="card-top">
+              <span class="card-ctx">Master 2 · UCA</span>
+            </div>
+            <h3><span lang="fr">Robot mobile Limo sous ROS 2</span><span lang="en">Limo mobile robot on ROS 2</span></h3>
+            <p lang="fr">Nœuds Python ROS 2 pour piloter un robot AgileX Limo au joystick et exploiter son lidar, testés en simulation Gazebo avant le robot réel. Étape suivante : un mode autonome qui sort d'un labyrinthe en suivant le mur.</p>
+            <p lang="en">Python ROS 2 nodes to drive an AgileX Limo robot with a joystick and read its lidar, tested in Gazebo before the real robot. Next step: an autonomous mode that gets out of a maze by wall-following.</p>
+            <ul class="tags"><li>ROS 2</li><li>Python</li><li>Gazebo</li><li>Lidar</li><li>Linux</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top">
+              <svg class="card-ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="7" cy="7" r="4"/><circle cx="25" cy="7" r="4"/><circle cx="7" cy="25" r="4"/><circle cx="25" cy="25" r="4"/><path d="M10 10l12 12M22 10 10 22"/><rect x="13" y="13" width="6" height="6" rx="1.5"/></svg>
+              <span class="card-ctx">IGA · Casablanca</span>
+            </div>
+            <h3><span lang="fr">Drone extincteur</span><span lang="en">Firefighting drone</span></h3>
+            <p lang="fr">Un drone pensé pour éteindre des départs de feu : conception CAO, dimensionnement mécanique et intégration des systèmes embarqués.</p>
+            <p lang="en">A drone designed to put out small fires: CAD design, mechanical sizing and embedded systems integration.</p>
+            <ul class="tags"><li lang="fr">CAO</li><li lang="en">CAD</li><li lang="fr">Mécanique</li><li lang="en">Mechanics</li><li lang="fr">Embarqué</li><li lang="en">Embedded</li></ul>
+          </article>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPÉTENCES ============ -->
+    <section class="section" id="competences">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">04 <span lang="fr">Compétences</span><span lang="en">Skills</span></p>
+          <h2 lang="fr">Du terrain à la donnée</h2>
+          <h2 lang="en">From the shop floor to the data</h2>
+        </header>
+
+        <div class="skills">
+          <article class="skill reveal skill-main">
+            <h3><span class="skill-num">A</span><span lang="fr">Automatisme</span><span lang="en">Automation</span></h3>
+            <ul class="tags">
+              <li>Siemens S7-1500 / S7-1200</li><li>TIA Portal</li><li>S7-300 · Step 7</li><li>Schneider</li>
+              <li>Ladder</li><li>Structured Text</li><li>Grafcet</li><li>GEMMA</li>
+              <li lang="fr">Supervision &amp; IHM</li><li lang="en">SCADA &amp; HMI</li><li>Profinet</li>
+              <li lang="fr">Pneumatique</li><li lang="en">Pneumatics</li>
+            </ul>
+          </article>
+          <article class="skill reveal skill-main">
+            <h3><span class="skill-num">B</span><span lang="fr">Robotique &amp; vision</span><span lang="en">Robotics &amp; vision</span></h3>
+            <ul class="tags">
+              <li>KUKA</li><li>FANUC</li><li>ABB</li><li>Stäubli</li>
+              <li lang="fr">Vision 3D Keyence</li><li lang="en">Keyence 3D vision</li>
+              <li lang="fr">Détection d'objets</li><li lang="en">Object detection</li>
+              <li lang="fr">Traitement d'images</li><li lang="en">Image processing</li>
+              <li>ROS</li><li>Gazebo</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <h3><span class="skill-num">C</span><span lang="fr">Embarqué</span><span lang="en">Embedded</span></h3>
+            <ul class="tags">
+              <li>C / C++</li><li>STM32</li><li>ESP32</li><li>Arduino</li><li lang="fr">Bus CAN</li><li lang="en">CAN bus</li><li>I²C · SPI · UART</li>
+              <li>OTA / FOTA</li><li lang="fr">Bancs de test</li><li lang="en">Test benches</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <h3><span class="skill-num">D</span><span lang="fr">Réseaux, IoT &amp; data</span><span lang="en">Networks, IoT &amp; data</span></h3>
+            <ul class="tags">
+              <li>MQTT</li><li>Node-RED</li><li>Grafana</li><li>TCP/IP · UDP</li><li>TLS</li><li>HTTP</li><li>VLAN</li><li>Firebase</li>
+              <li>Python</li><li lang="fr">IA edge</li><li lang="en">Edge AI</li><li>Machine learning</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <h3><span class="skill-num">E</span><span lang="fr">Qualité &amp; normes</span><span lang="en">Quality &amp; standards</span></h3>
+            <ul class="tags">
+              <li>MISRA C:2012/2023</li><li>MISRA C++:2023</li><li lang="fr">Analyse statique</li><li lang="en">Static analysis</li>
+              <li lang="fr">Revue de code</li><li lang="en">Code review</li><li lang="fr">Cycle en V</li><li lang="en">V-model</li>
+              <li lang="fr">ISO 26262 (notions)</li><li lang="en">ISO 26262 (awareness)</li>
+              <li lang="fr">DO-178B/C (notions)</li><li lang="en">DO-178B/C (awareness)</li>
+              <li lang="fr">ETSI EN 303 645 (notions)</li><li lang="en">ETSI EN 303 645 (awareness)</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <h3><span class="skill-num">F</span><span lang="fr">Commande &amp; outils</span><span lang="en">Control &amp; tools</span></h3>
+            <ul class="tags">
+              <li>MATLAB / Simulink</li><li>PID</li><li lang="fr">Optimisation (gradient, Gauss-Newton)</li><li lang="en">Optimisation (gradient, Gauss-Newton)</li>
+              <li>Git</li><li>LabVIEW</li><li lang="fr">CAO</li><li lang="en">CAD</li>
+              <li lang="fr">Schémas électriques</li><li lang="en">Electrical schematics</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARCOURS ============ -->
+    <section class="section section-alt" id="parcours">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">05 <span lang="fr">Parcours</span><span lang="en">Background</span></p>
+          <h2 lang="fr">Du dépannage électronique à la cellule robotisée</h2>
+          <h2 lang="en">From electronics repair to robotic cells</h2>
+        </header>
+
+        <div class="timelines">
+          <div class="reveal">
+            <h3 class="tl-title"><span lang="fr">Expérience</span><span lang="en">Experience</span></h3>
+            <ol class="timeline">
+              <li class="tl-hl">
+                <p class="tl-date"><span lang="fr">juin – juil. 2026</span><span lang="en">Jun – Jul 2026</span></p>
+                <h4><span lang="fr">Ingénieur stagiaire automaticien-roboticien</span><span lang="en">Automation &amp; Robotics Engineering Intern</span></h4>
+                <p class="tl-org">Institut Pascal · Clermont-Ferrand, France</p>
+                <p lang="fr">Cellule robotisée KUKA guidée par vision 3D Keyence, automates Siemens et Schneider, convoyeur synchronisé, supervision web.</p>
+                <p lang="en">KUKA robotic cell guided by Keyence 3D vision, Siemens and Schneider PLCs, synchronised conveyor, web supervision.</p>
+              </li>
+              <li>
+                <p class="tl-date"><span lang="fr">janv. – sept. 2025</span><span lang="en">Jan – Sep 2025</span></p>
+                <h4><span lang="fr">Mission réseaux et sécurité</span><span lang="en">Network &amp; security assignment</span></h4>
+                <p class="tl-org">Data Security · Casablanca, <span lang="fr">Maroc</span><span lang="en">Morocco</span></p>
+                <p lang="fr">Configuration de switchs réseau (VLAN, adressage IP) pour la vidéosurveillance et la sécurité incendie, programmation d'équipements de sûreté, formation des clients et des nouveaux techniciens.</p>
+                <p lang="en">Configured network switches (VLAN, IP addressing) for video surveillance and fire safety, programmed security equipment, trained customers and new technicians.</p>
+              </li>
+              <li>
+                <p class="tl-date"><span lang="fr">fév. 2024 – sept. 2025</span><span lang="en">Feb 2024 – Sep 2025</span></p>
+                <h4><span lang="fr">Ingénieur stagiaire systèmes embarqués</span><span lang="en">Embedded Systems Engineering Intern</span></h4>
+                <p class="tl-org">Gwenod · Casablanca, <span lang="fr">Maroc</span><span lang="en">Morocco</span> · <span lang="fr">en parallèle des études</span><span lang="en">alongside studies</span></p>
+                <p lang="fr">Firmwares C/C++ (STM32, ESP32) pour objets connectés : acquisition de capteurs, communication MQTT, HTTP, TCP/UDP. Prototypes électroniques, interface web de supervision, câblage E/S, tests sur bancs d'essais, versions sous Git.</p>
+                <p lang="en">C/C++ firmware (STM32, ESP32) for connected devices: sensor acquisition, MQTT, HTTP, TCP/UDP communication. Electronic prototypes, web monitoring dashboard, I/O wiring, test-bench validation, Git versioning.</p>
+              </li>
+              <li>
+                <p class="tl-date">2019 – 2020</p>
+                <h4><span lang="fr">Électronicien (temps partiel)</span><span lang="en">Electronics technician (part-time)</span></h4>
+                <p class="tl-org">Electro-Tech · Togo</p>
+                <p lang="fr">Maintenance d'appareils, installation de systèmes et programmation de récepteurs. Là où tout a commencé.</p>
+                <p lang="en">Device maintenance, system installation and receiver programming. Where it all started.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="reveal">
+            <h3 class="tl-title"><span lang="fr">Formation</span><span lang="en">Education</span></h3>
+            <ol class="timeline">
+              <li class="tl-hl">
+                <p class="tl-date">2025 – 2027</p>
+                <h4><span lang="fr">Master Automatique, Robotique-Mécatronique</span><span lang="en">MSc Control, Robotics &amp; Mechatronics</span></h4>
+                <p class="tl-org">Université Clermont Auvergne</p>
+                <p lang="fr">Robots FANUC, ABB et Stäubli · ROS et Gazebo · MATLAB/Simulink, asservissement PID · optimisation.</p>
+                <p lang="en">FANUC, ABB and Stäubli robots · ROS and Gazebo · MATLAB/Simulink, PID control · optimisation.</p>
+              </li>
+              <li>
+                <p class="tl-date">2024 – 2026</p>
+                <h4><span lang="fr">Cycle ingénieur Systèmes embarqués (Bac+5)</span><span lang="en">Engineering degree, Embedded Systems</span></h4>
+                <p class="tl-org">IGA · Casablanca · <span lang="fr">double cursus</span><span lang="en">dual degree</span></p>
+              </li>
+              <li>
+                <p class="tl-date">2021 – 2024</p>
+                <h4><span lang="fr">Licence Ingénierie des Systèmes Électroniques</span><span lang="en">BSc Electronic Systems Engineering</span></h4>
+                <p class="tl-org">IGA · Casablanca</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DISTINCTIONS ============ -->
+    <section class="section" id="distinctions">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">06 <span lang="fr">Distinctions</span><span lang="en">Awards</span></p>
+          <h2 lang="fr">Compétitions, certifications, langues</h2>
+          <h2 lang="en">Competitions, certifications, languages</h2>
+        </header>
+
+        <div class="awards">
+          <article class="award reveal">
+            <button class="award-cover" type="button" data-open="smartelect2024" data-index="0" aria-label="Voir les photos de SmartElect 2024">
+              <img src="assets/media/competitions/smartgate-trophee-thumb.jpg" width="560" height="724" loading="lazy" alt="Remise du prix SmartElect 2024">
+              <span class="cover-badge">3 photos</span>
+            </button>
+            <div class="award-body">
+              <p class="award-rank">🥇 <span lang="fr">1re place</span><span lang="en">1st place</span></p>
+              <h3>SmartElect 2024</h3>
+              <p><span lang="fr">Cycle ingénieur · projet SmartGate</span><span lang="en">Engineering track · SmartGate project</span></p>
+            </div>
+          </article>
+          <article class="award reveal">
+            <button class="award-cover" type="button" data-open="is4bi" data-index="0" aria-label="Voir les photos de IS4BI 2024">
+              <img src="assets/media/competitions/is4bi-prix-thumb.jpg" width="560" height="374" loading="lazy" alt="Remise du 2e prix IS4BI 2024" style="object-position: 62% 40%">
+              <span class="cover-badge">3 photos</span>
+            </button>
+            <div class="award-body">
+              <p class="award-rank">🥈 <span lang="fr">2e place</span><span lang="en">2nd place</span></p>
+              <h3>IS4BI 2024</h3>
+              <p><span lang="fr">Projet Smart Home, en équipe de 4</span><span lang="en">Smart Home project, team of 4</span></p>
+            </div>
+          </article>
+          <article class="award reveal">
+            <button class="award-cover" type="button" data-open="smartelect2023" data-index="0" aria-label="Voir la photo de SmartElect 2023">
+              <img src="assets/media/competitions/smartelect-2023-thumb.jpg" width="560" height="315" loading="lazy" alt="Finale SmartElect 2023">
+              <span class="cover-badge">1 photo</span>
+            </button>
+            <div class="award-body">
+              <p class="award-rank">🥇 <span lang="fr">1re place</span><span lang="en">1st place</span></p>
+              <h3>SmartElect 2023</h3>
+              <p><span lang="fr">Arrosage automatique connecté</span><span lang="en">Connected automatic watering</span></p>
+            </div>
+          </article>
+        </div>
+
+        <div class="extras">
+          <article class="extra reveal">
+            <h3><span lang="fr">Bourse</span><span lang="en">Scholarship</span></h3>
+            <ul>
+              <li><strong lang="fr">Bourse d'excellence DBS</strong><strong lang="en">DBS Excellence Scholarship</strong> 2021 – 2026</li>
+            </ul>
+          </article>
+          <article class="extra reveal">
+            <h3>Certifications</h3>
+            <ul>
+              <li><strong>Cisco</strong> CCNA: Introduction to Networks · 2024</li>
+              <li><strong>IBM</strong> Python for Data Science · 2025</li>
+              <li><strong>Cognitive Class</strong> Deep Learning Fundamentals · 2025</li>
+              <li><strong>Cognitive Class</strong> SQL and Relational Databases · 2025</li>
+            </ul>
+          </article>
+          <article class="extra reveal">
+            <h3><span lang="fr">Langues</span><span lang="en">Languages</span></h3>
+            <ul>
+              <li><strong lang="fr">Français</strong><strong lang="en">French</strong> <span lang="fr">langue maternelle</span><span lang="en">native</span></li>
+              <li><strong lang="fr">Anglais</strong><strong lang="en">English</strong> <span lang="fr">B1, anglais technique</span><span lang="en">B1, technical English</span></li>
+              <li><strong lang="fr">Japonais</strong><strong lang="en">Japanese</strong> <span lang="fr">notions, en autoformation</span><span lang="en">basic, self-taught</span></li>
+            </ul>
+          </article>
+          <article class="extra reveal">
+            <h3><span lang="fr">Hors du labo</span><span lang="en">Outside the lab</span></h3>
+            <ul>
+              <li><strong lang="fr">Bénévole AFEV</strong><strong lang="en">AFEV volunteer</strong> <span lang="fr">accompagnement éducatif, depuis nov. 2025</span><span lang="en">educational mentoring, since Nov. 2025</span></li>
+              <li><strong>Handball</strong></li>
+              <li><strong lang="fr">Lecture</strong><strong lang="en">Reading</strong> <span lang="fr">science-fiction, fantasy</span><span lang="en">sci-fi, fantasy</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact reveal">
+          <p class="eyebrow">07 Contact</p>
+          <h2 lang="fr">Un poste, un projet, une question technique&nbsp;?</h2>
+          <h2 lang="en">A role, a project, a technical question?</h2>
+          <p class="contact-lead" lang="fr">Automatisme, robotique, vision ou systèmes embarqués, partout en France et en Europe. Le plus simple&nbsp;: un e-mail.</p>
+          <p class="contact-lead" lang="en">Automation, robotics, vision or embedded systems, anywhere in France or Europe. The easiest way: an email.</p>
+
+          <div class="mail-row">
+            <a class="mail" href="mailto:ourokader.ab@gmail.com">ourokader.ab@gmail.com</a>
+            <button class="btn btn-ghost btn-sm copy" type="button" data-copy="ourokader.ab@gmail.com">
+              <span class="copy-idle"><span lang="fr">Copier</span><span lang="en">Copy</span></span>
+              <span class="copy-done" aria-live="polite"><span lang="fr">Copié ✓</span><span lang="en">Copied ✓</span></span>
+            </button>
+          </div>
+
+          <div class="cta-row cta-center">
+            <a class="btn btn-primary" href="mailto:ourokader.ab@gmail.com">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg><span lang="fr">M'écrire</span><span lang="en">Email me</span>
+            </a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/abdel-kader-ouro-yondou-365103244/" target="_blank" rel="noopener">
+              <svg class="ico ico-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg>LinkedIn
+            </a>
+            <a class="btn btn-ghost" href="assets/cv/CV_OURO-YONDOU_Automatisme_Robotique_FR.pdf" download>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span lang="fr">CV en français</span><span lang="en">CV (French)</span>
+            </a>
+            <a class="btn btn-ghost" href="assets/cv/CV_OURO-YONDOU_Robotics_Automation_EN.pdf" download>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span lang="fr">CV en anglais</span><span lang="en">CV (English)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Abdel-Kader Ouro-Yondou · Clermont-Ferrand</p>
+      <a href="#top"><span lang="fr">Haut de page ↑</span><span lang="en">Back to top ↑</span></a>
+    </div>
+  </footer>
+
+  <!-- ============ VISIONNEUSE (photos et vidéos en grand) ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse" hidden>
+    <div class="lb-top">
+      <span class="lb-count" aria-live="polite"></span>
+      <button class="lb-btn lb-close" type="button" aria-label="Fermer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="lb-stage"></div>
+    <button class="lb-btn lb-prev" type="button" aria-label="Précédent"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+    <button class="lb-btn lb-next" type="button" aria-label="Suivant"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+    <p class="lb-caption"></p>
+    <div class="lb-strip"></div>
+  </div>
+
+  <script src="assets/js/galleries.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

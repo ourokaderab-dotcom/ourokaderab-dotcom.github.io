@@ -1,0 +1,12 @@
+# Vidéos sources (trop lourdes pour le site)
+VIDEO_PROJET KUKA/
+# Fichiers de travail de la bannière LinkedIn (pas utiles au site)
+linkedin/
+# Réglages locaux de l'éditeur
+.claude/
+# Dossiers de photos et vidéos sources (versions web dans assets/media)
+ASSERVISEMENT/
+PICK AND PLACE AUTOMATE/
+ROBOT_LIMO/
+# Guide personnel, pas publié
+GUIDE_MISE_A_JOUR.md
